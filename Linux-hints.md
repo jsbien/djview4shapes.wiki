@@ -1,0 +1,1 @@
+djview-shapes |& tee -a djview-shapes.log
